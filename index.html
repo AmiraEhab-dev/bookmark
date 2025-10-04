@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- font family from google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&display=swap" rel="stylesheet">
+    <!-- font awesome style file -->
+    <link rel="stylesheet" href="./CSS/all.min.css">
+    <!-- bootstrap styling file -->
+    <link rel="stylesheet" href="./CSS/bootstrap.min.css">
+    <!-- the main style file -->
+    <link rel="stylesheet" href="./CSS/style.css">
+
+    <!-- icon of the title -->
+    <link rel="icon" href="./img/bookmark.jpg">
+    <title>Bookmark</title>
+
+   
+  
+
+
+
+</head>
+<body>
+<div class="main"> 
+    
+    <div class="container mt-5">
+     
+        <div class="row text-center">
+            <div class="col-md-12">
+              <div class="content  ">
+                <h1>Bookmarker</h1> 
+               <div class=" p-content d-flex  justify-content-center align-items-center mt-5">
+               <i class="fa-solid fa-bookmark fs-4 pb-2 pe-3"></i>
+               <p >Bookmark your favorite sites</p>
+               <i class="fa-solid fa-bookmark fs-4 pb-2 ps-3"></i>
+            </div>
+            </div>
+               <form class="" action="">
+                <div class=" d-flex  align-items-center  mt-5 pb-2">
+                    <i class="fa-solid fa-book-bookmark pe-2 pb-2"></i>
+                    <h2 class="h6 fw-bold "> Site Name</h2>
+            </div>
+                <input id="siteName" oninput="validate(nameRegex,siteName)" type="text" class="form-control" placeholder="Bookmark Name"/>
+                <p id="nameMsg"   class="message text-danger text-start ps-2  mt-2 d-none">*Site name must start with a letter and contain 3 to 16 characters (letters and numbers only).</p>
+                
+                <div class=" d-flex  align-items-center mt-5 pb-2">
+                    <i class="fa-solid fa-link pe-2" pe-2 pb-2"></i>
+                    <h2 class="h6 fw-bold "> Site URL</h2>
+            </div>
+                <input type="text" id="urlSite" oninput="validate(urlRegex, urlSite)" class="form-control" placeholder="Website Link"/>
+                <p id="urlMsg"   class="message text-danger mt-2 text-start ps-2 d-none">*Please enter a valid URL starting with http:// or https:// (e.g., {[https://www.google.com](https://www.google.com)}).</p>
+
+
+
+                <button type="button" onclick="addMark()" class=" btn-pink text-white fw-bold mt-5   ">submit</button>
+
+               </form>
+            </div>
+
+                <table class="table table-striped mt-5 text-center bg-light" >
+                    <thead class="mt-5">
+                        <tr>
+                            <th class="text-capitalize">index</th>
+                            <th class="text-capitalize">Website name</th>
+                            <th class="text-capitalize">visit</th>
+                            <th class="text-capitalize">delete</th>
+                        </tr>
+                    </thead>
+                    <tbody id="markBody">
+                     
+                    </tbody>
+
+                </table>
+            
+        </div>
+    </div>
+
+</div> 
+
+
+
+
+    <!-- bootstrap script file -->
+    <script src="Js/bootstrap.bundle.min.js"></script>
+    <!-- the main script file -->
+    <script src="Js/main.js"></script>
+</body>
+</html>

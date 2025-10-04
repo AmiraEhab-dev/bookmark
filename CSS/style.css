@@ -1,0 +1,73 @@
+
+:root{
+    --main-color:palevioletred;
+    --secondary-color:rgb(221, 26, 221);
+}
+body{
+    
+   font-family:"PT Sans Caption",sans-serif ; 
+   background-image: url("../img/bookma.webp");
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size:cover;
+
+}
+p{
+    font-family: Righteous, cursive;
+    font-size: 25px;
+    font-weight: 500;
+    
+}
+.p-content{
+    background-image: linear-gradient(to right,palevioletred,rgb(221,26,221));
+    -webkit-background-clip: text;
+    color: transparent;
+}
+.message{
+    font-family: sans-serif;
+    font-size: 14px;
+}
+
+h1{
+    font-family: "Edu NSW ACT Cursive", cursive;
+    font-size: 50px;
+    font-weight: 500;
+    position: relative;
+   
+}
+h1::before {
+    content: "";
+    position: absolute;
+    width: 27%;
+    height: 25%;
+    left: 37%;
+    bottom: 10px;
+    background-color:var(--main-color);
+    transition: height 350ms;
+    z-index: -1;
+}
+h1:hover::before{
+  height: 45%;
+}
+
+
+.form-control:focus{
+    color: #212529;
+    background-color: #fff;
+    border-color: var(--main-color);
+    outline: 0;
+    box-shadow: 0 0 0 0.10rem var(--secondary-color);
+}
+.btn-pink{
+    background-color: var(--main-color);
+    
+}
+form button{
+    border: none;
+    width: 100px;
+    height: 50px;
+    border-radius: 10px;
+}
+form button:hover{
+    background-color: var(--secondary-color);
+}
